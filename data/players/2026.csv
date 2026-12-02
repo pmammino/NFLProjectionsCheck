@@ -156,7 +156,7 @@ PlayerID,Name,Team,Pos
 14463,Colby Parkinson,LAR,TE
 14464,Quez Watkins,IND,WR
 14465,Tua Tagovailoa,ATL,QB
-14495,Cody White,LV,WR
+14495,Cody White,MIN,WR
 14506,Tee Higgins,CIN,WR
 14509,Justin Jefferson,MIN,WR
 14510,Darnell Mooney,NYG,WR
@@ -376,7 +376,7 @@ PlayerID,Name,Team,Pos
 17185,Jalen Brooks,ARI,WR
 17218,E.J. Jenkins,PHI,TE
 17271,Ryan Miller,NE,WR
-17319,Jaleel McLaughlin,CLE,RB
+17319,Jaleel McLaughlin,LAC,RB
 17330,Brycen Tremayne,CAR,WR
 17335,Julian Hill,NE,TE
 17465,Carlos Washington,MIA,RB
@@ -545,7 +545,7 @@ PlayerID,Name,Team,Pos
 18653,Graham Mertz,HOU,QB
 18811,Jacory Croskey-Merritt,WAS,RB
 18822,Caleb Lohner,DEN,TE
-18841,Ke'Shawn Williams,CIN,WR
+18841,Ke'Shawn Williams,ARI,WR
 18863,Carter Runyon,LV,TE
 18886,Lan Larison,NE,RB
 18889,Efton Chism,NE,WR
@@ -619,6 +619,7 @@ PlayerID,Name,Team,Pos
 19331,Harrison Wallace,ARI,WR
 19335,Eli Heidenreich,PIT,RB
 19336,Barion Brown,NO,WR
+19337,Dillon Bell,CLE,WR
 19340,Kaden Wetjen,PIT,WR
 19343,Caleb Douglas,MIA,WR
 19344,Jeff Caldwell,KC,WR

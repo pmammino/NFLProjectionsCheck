@@ -1,0 +1,18 @@
+Season,Week,PlayerID,Name,Team,Pos,Opp,Stat,Book,Line,Side,Proj,Odds,OppositeOdds,ImpliedProb,FairProb,Hold,OneSided,OurProb,ProjProb,Edge,ModelEdge,EdgeBasis,DevigMethod,PriceModel,MedianAdj,SpreadModel,Slot,Bettable,LineSource,FixtureID,CapturedAt
+2026,13,17784,Bucky Irving,TB,RB,vs LAC,rushAtt,DraftKings,27.5,over,20.89,1040,,0.0877,0.0877,,1,0.1367,0.1871,0.0490,0.0490,ev,none,pool,,tweedie,saturday,1,live,20261206F70F8146,2026-12-05T22:13:09.962Z
+2026,13,18466,Xavier Restrepo,TEN,WR,vs WAS,receptions,BetRivers,2.5,over,1.82,310,,0.2439,0.2439,,1,0.2921,0.4286,0.0482,0.0482,ev,none,pool,,tweedie,saturday,1,live,20261206D475D1C2,2026-12-05T22:13:09.962Z
+2026,13,16933,Chris Rodriguez Jr.,JAX,RB,at CHI,recYds,DraftKings,14.5,over,10.95,482,,0.1718,0.1718,,1,0.2136,0.4138,0.0417,0.0417,ev,none,pool,,tweedie,saturday,1,live,2026120617DF7891,2026-12-05T22:13:09.962Z
+2026,13,18466,Xavier Restrepo,TEN,WR,vs WAS,receptions,BetRivers,3.5,over,1.82,800,,0.1111,0.1111,,1,0.1510,0.2411,0.0399,0.0399,ev,none,pool,,tweedie,saturday,1,live,20261206D475D1C2,2026-12-05T22:13:09.962Z
+2026,13,16897,Zach Charbonnet,SEA,RB,vs DAL,rushAtt,BetRivers,19.5,over,18.18,123,,0.4484,0.4484,,1,0.4870,0.3917,0.0386,0.0386,ev,none,pool,,tweedie,saturday,1,live,202612080E8A7EBD,2026-12-05T22:13:09.962Z
+2026,13,16033,Isaiah Likely,NYG,TE,vs SF,receptions,BetRivers,7.5,over,5.31,510,,0.1639,0.1639,,1,0.2022,0.2549,0.0383,0.0383,ev,none,pool,,tweedie,saturday,1,live,20261206129AA1A1,2026-12-05T22:13:09.962Z
+2026,13,13449,Devin Singletary,NYG,RB,vs SF,rushYds,DraftKings,59.5,over,40.01,283,,0.2611,0.2611,,1,0.2975,0.2376,0.0364,0.0364,ev,none,pool,,tweedie,saturday,1,live,20261206129AA1A1,2026-12-05T22:13:09.962Z
+2026,13,15357,Trevor Lawrence,JAX,QB,at CHI,passYds,BetRivers,274.5,over,251.06,380,,0.2083,0.2083,,1,0.2444,0.3785,0.0360,0.0360,ev,none,pool,,tweedie,saturday,1,live,2026120617DF7891,2026-12-05T22:13:09.962Z
+2026,13,17792,Ray Davis,BUF,RB,at NE,rushYds,DraftKings,29.5,over,5.4,880,,0.1020,0.1020,,1,0.1368,0.0730,0.0348,0.0348,ev,none,pool,,tweedie,saturday,1,live,202612061B4D5203,2026-12-05T22:13:09.962Z
+2026,13,13449,Devin Singletary,NYG,RB,vs SF,rushYds,DraftKings,49.5,over,40.01,165,,0.3774,0.3774,,1,0.4116,0.3298,0.0342,0.0342,ev,none,pool,,tweedie,saturday,1,live,20261206129AA1A1,2026-12-05T22:13:09.962Z
+2026,13,17792,Ray Davis,BUF,RB,at NE,rushYds,DraftKings,24.5,over,5.4,620,,0.1389,0.1389,,1,0.1730,0.1180,0.0341,0.0341,ev,none,pool,,tweedie,saturday,1,live,202612061B4D5203,2026-12-05T22:13:09.962Z
+2026,13,16033,Isaiah Likely,NYG,TE,vs SF,receptions,BetRivers,8.5,over,5.31,1000,,0.0909,0.0909,,1,0.1245,0.1646,0.0336,0.0336,ev,none,pool,,tweedie,saturday,1,live,20261206129AA1A1,2026-12-05T22:13:09.962Z
+2026,13,17792,Ray Davis,BUF,RB,at NE,rushYds,DraftKings,19.5,over,5.4,409,,0.1965,0.1965,,1,0.2284,0.1870,0.0320,0.0320,ev,none,pool,,tweedie,saturday,1,live,202612061B4D5203,2026-12-05T22:13:09.962Z
+2026,13,16933,Chris Rodriguez Jr.,JAX,RB,at CHI,recYds,DraftKings,19.5,over,10.95,800,,0.1111,0.1111,,1,0.1423,0.3055,0.0312,0.0312,ev,none,pool,,tweedie,saturday,1,live,2026120617DF7891,2026-12-05T22:13:09.962Z
+2026,13,13449,Devin Singletary,NYG,RB,vs SF,rushYds,DraftKings,69.5,over,40.01,471,,0.1751,0.1751,,1,0.2058,0.1670,0.0306,0.0306,ev,none,pool,,tweedie,saturday,1,live,20261206129AA1A1,2026-12-05T22:13:09.962Z
+2026,13,14510,Darnell Mooney,NYG,WR,vs SF,receptions,BetRivers,3.5,over,1.18,600,,0.1429,0.1429,,1,0.1731,0.0614,0.0303,0.0303,ev,none,pool,,tweedie,saturday,1,live,20261206129AA1A1,2026-12-05T22:13:09.962Z
+2026,13,17792,Ray Davis,BUF,RB,at NE,rushYds,DraftKings,39.5,over,5.4,1540,,0.0610,0.0610,,1,0.0913,0.0266,0.0303,0.0303,ev,none,pool,,tweedie,saturday,1,live,202612061B4D5203,2026-12-05T22:13:09.962Z

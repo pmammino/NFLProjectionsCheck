@@ -24,6 +24,7 @@ PlayerID,Name,Team,Pos
 10074,Marcus Mariota,WAS,QB
 10126,Ameer Abdullah,JAX,RB
 10133,Stefon Diggs,WAS,WR
+10208,Phillip Dorsett,ARI,WR
 10215,Darren Waller,CAR,TE
 10234,DeAndre Carter,DET,WR
 10729,Jared Goff,DET,QB
@@ -74,7 +75,7 @@ PlayerID,Name,Team,Pos
 12490,Sam Darnold,SEA,QB
 12507,Saquon Barkley,PHI,RB
 12508,Christian Kirk,SF,WR
-12511,Nick Mullens,JAX,QB
+12511,Nick Mullens,SEA,QB
 12514,Dalton Schultz,HOU,TE
 12559,Mark Andrews,BAL,TE
 12561,Lamar Jackson,BAL,QB
@@ -135,7 +136,7 @@ PlayerID,Name,Team,Pos
 14131,Stephen Carlson,CHI,TE
 14246,Tom Kennedy,DET,WR
 14318,Gunner Olszewski,NYG,WR
-14370,AJ Dillon,CAR,RB
+14370,AJ Dillon,PHI,RB
 14371,Jordan Love,GB,QB
 14376,Jauan Jennings,MIN,WR
 14378,Michael Pittman,PIT,WR
@@ -165,6 +166,7 @@ PlayerID,Name,Team,Pos
 14608,Charlie Woerner,ATL,TE
 14630,Juwan Johnson,NO,TE
 14636,Devin Duvernay,ARI,WR
+14641,K.J. Osborn,TEN,WR
 14657,Rico Dowdle,PIT,RB
 14750,Nick Westbrook-Ikhine,IND,WR
 15183,Ja'Marr Chase,CIN,WR
@@ -370,6 +372,7 @@ PlayerID,Name,Team,Pos
 17043,Roman Wilson,PIT,WR
 17045,Xavier Gipson,NYG,WR
 17057,Isaiah Davis,NYJ,RB
+17061,Sean Clifford,CIN,QB
 17081,Konata Mumpfield,LAR,WR
 17091,Emari Demercado,HOU,RB
 17130,Blake Whiteheart,CLE,TE
@@ -458,6 +461,7 @@ PlayerID,Name,Team,Pos
 18300,British Brooks,HOU,RB
 18301,David Martin-Robinson,TEN,TE
 18307,Kameron Johnson,TB,WR
+18407,Qadir Ismail,CHI,TE
 18443,DJ Giddens,IND,RB
 18445,Omarion Hampton,LAC,RB
 18448,DJ Uiagalelei,LAC,QB
@@ -465,6 +469,7 @@ PlayerID,Name,Team,Pos
 18450,Ollie Gordon,MIA,RB
 18451,Robert Henry,WAS,RB
 18453,Andrew Armstrong,KC,WR
+18454,Josh Kelly,HOU,WR
 18457,Jack Bech,LV,WR
 18460,Colston Loveland,CHI,TE
 18463,Kalel Mullings,TEN,RB
@@ -529,7 +534,7 @@ PlayerID,Name,Team,Pos
 18562,Pat Bryant,DEN,WR
 18565,Kurtis Rourke,SF,QB
 18567,LaJohntay Wester,BAL,WR
-18569,Jimmy Horn,CAR,WR
+18569,Jimmy Horn,CLE,WR
 18573,Gavin Bartholomew,MIN,TE
 18574,Jaxson Dart,NYG,QB
 18578,Travis Hunter,JAX,WR
@@ -557,6 +562,7 @@ PlayerID,Name,Team,Pos
 18938,Jahdae Walker,CHI,WR
 18941,Gage Larvadain,BAL,WR
 18946,Anthony Tyus,CAR,RB
+18949,Amar Johnson,LAC,RB
 18958,Darius Cooper,PHI,WR
 18968,Nick Kallerup,SEA,TE
 19007,Jimmy Holiday,KC,WR
@@ -656,6 +662,7 @@ PlayerID,Name,Team,Pos
 19645,Matthew Caldwell,LAR,QB
 19655,Greg Desrosiers,NYG,RB
 19668,Malik McClain,NYJ,WR
+19677,Nick DeGennaro,WAS,WR
 19681,Seydou Traore,MIA,TE
 19682,Hayden Large,CHI,TE
 19898,CJ Williams,JAX,WR

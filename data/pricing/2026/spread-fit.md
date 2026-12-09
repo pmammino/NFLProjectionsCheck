@@ -1,6 +1,6 @@
 # Is the projection's band too narrow? — 2026
 
-60,625 live markets (every rung of every ladder) with a graded outcome, weeks 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12. Every projection is the one that capture actually had, rebuilt from git history.
+68,159 live markets (every rung of every ladder) with a graded outcome, weeks 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13. Every projection is the one that capture actually had, rebuilt from git history.
 
 ## 1. Is the band too narrow?
 
@@ -10,25 +10,25 @@ The projection's own P(over) against how often the over happened, all rungs, all
 
 | projection says | rungs | projection | widened | happened |
 | --- | --- | --- | --- | --- |
-| 0–3% | 5,425 | 0.9% | 5.7% | 9.5% |
-| 3–10% | 4,482 | 6.2% | 16.6% | 13.2% |
-| 10–25% | 6,000 | 17.1% | 27.4% | 21.4% |
-| 25–50% | 8,406 | 38.0% | 42.3% | 36.8% |
-| 50–75% | 11,308 | 62.3% | 57.8% | 54.0% |
-| 75–90% | 4,959 | 81.9% | 71.8% | 73.8% |
-| 90–100% | 1,118 | 93.5% | 83.1% | 85.4% |
+| 0–3% | 5,925 | 0.9% | 5.8% | 9.9% |
+| 3–10% | 4,944 | 6.2% | 16.7% | 13.4% |
+| 10–25% | 6,646 | 17.1% | 27.4% | 21.8% |
+| 25–50% | 9,401 | 38.0% | 42.3% | 36.9% |
+| 50–75% | 12,692 | 62.3% | 57.9% | 54.4% |
+| 75–90% | 5,583 | 82.0% | 71.8% | 73.5% |
+| 90–100% | 1,341 | 93.6% | 83.3% | 84.2% |
 
 **counts** (passAtt, completions, rushAtt, receptions) — best multiplier 1.30
 
 | projection says | rungs | projection | widened | happened |
 | --- | --- | --- | --- | --- |
-| 0–3% | 1,600 | 1.1% | 3.6% | 8.8% |
-| 3–10% | 2,180 | 6.3% | 11.8% | 10.1% |
-| 10–25% | 3,328 | 17.1% | 23.1% | 17.2% |
-| 25–50% | 4,621 | 38.0% | 40.7% | 37.2% |
-| 50–75% | 4,582 | 61.6% | 59.0% | 58.4% |
-| 75–90% | 2,105 | 82.0% | 76.1% | 78.1% |
-| 90–100% | 511 | 93.4% | 88.0% | 80.0% |
+| 0–3% | 1,836 | 1.1% | 3.5% | 9.0% |
+| 3–10% | 2,469 | 6.3% | 11.8% | 10.1% |
+| 10–25% | 3,798 | 17.1% | 23.1% | 16.9% |
+| 25–50% | 5,269 | 38.0% | 40.7% | 36.4% |
+| 50–75% | 5,250 | 61.6% | 59.0% | 57.6% |
+| 75–90% | 2,401 | 82.1% | 76.1% | 77.9% |
+| 90–100% | 604 | 93.5% | 88.2% | 81.0% |
 
 "Happened" tends to sit a little above any price: the actuals feed omits players with an all-zero line, which tilts outcomes toward overs.
 
@@ -62,25 +62,27 @@ Multiplier on the floor and ceiling distances from the median (1 = as projected)
 | going into week 11 | counts | 14,215 | 1358 | 1.30 | 0.07 | **1.23** | applied |
 | going into week 12 | yards | 37,331 | 1626 | 1.60 | 0.06 | **1.54** | applied |
 | going into week 12 | counts | 16,567 | 1534 | 1.30 | 0.06 | **1.24** | applied |
+| going into week 13 | yards | 41,698 | 1859 | 1.60 | 0.07 | **1.53** | applied |
+| going into week 13 | counts | 18,927 | 1762 | 1.30 | 0.05 | **1.25** | applied |
 
 Each week on its own (best multiplier from that week's rows alone; – under 150 rows):
 
-| group | wk 1 | wk 2 | wk 3 | wk 4 | wk 5 | wk 6 | wk 7 | wk 8 | wk 9 | wk 10 | wk 11 | wk 12 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| yards | 2.50 | 2.50 | 1.20 | 2.50 | 1.70 | 1.40 | 1.60 | 1.70 | 1.50 | 1.70 | 1.60 | 1.40 |
-| counts | 2.50 | – | – | 1.30 | 1.20 | 1.70 | 1.10 | 1.50 | 1.10 | 1.50 | 1.50 | 1.20 |
+| group | wk 1 | wk 2 | wk 3 | wk 4 | wk 5 | wk 6 | wk 7 | wk 8 | wk 9 | wk 10 | wk 11 | wk 12 | wk 13 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| yards | 2.50 | 2.50 | 1.20 | 2.50 | 1.70 | 1.40 | 1.60 | 1.70 | 1.50 | 1.70 | 1.60 | 1.40 | 1.80 |
+| counts | 2.50 | – | – | 1.30 | 1.20 | 1.70 | 1.10 | 1.50 | 1.10 | 1.50 | 1.50 | 1.20 | 1.30 |
 
 It is above 1 everywhere it can be measured, but how far above moves with the week and the amount of ladder. That is why the used number is pooled, marked down and capped rather than the best fit.
 
 ## 3. Walk-forward: does it price the projection better?
 
-Weeks 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, each priced with the multiplier fitted on the weeks before it. Projection-alone Brier against what happened (lower is better); the difference is widened − as-projected, clustered by player-week, so negative is better.
+Weeks 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, each priced with the multiplier fitted on the weeks before it. Projection-alone Brier against what happened (lower is better); the difference is widened − as-projected, clustered by player-week, so negative is better.
 
 |  | markets | player-weeks | as projected | widened | widened − projected | log-loss: projected → widened |
 | --- | --- | --- | --- | --- | --- | --- |
-| near the money | 31,001 | 1644 | 0.2486 | 0.2428 | -0.0058 (z -9.2) | 0.7086 → 0.6885 |
-| long-shot overs (books 3–15%) | 13,416 | 1632 | 0.0794 | 0.0822 | +0.0028 (z 3.5) | 0.3415 → 0.3188 |
-| all rungs | 59,281 | 1645 | 0.1868 | 0.1850 | -0.0018 (z -3.5) | 0.5769 → 0.5586 |
+| near the money | 35,100 | 1843 | 0.2487 | 0.2428 | -0.0059 (z -9.7) | 0.7088 → 0.6882 |
+| long-shot overs (books 3–15%) | 14,921 | 1829 | 0.0813 | 0.0840 | +0.0027 (z 3.6) | 0.3503 → 0.3245 |
+| all rungs | 66,815 | 1844 | 0.1880 | 0.1860 | -0.0020 (z -4.0) | 0.5807 → 0.5610 |
 
 ## 3b. Does the cap decide it?
 
@@ -88,10 +90,10 @@ The same walk-forward under other caps, so the choice of cap does not quietly de
 
 | cap | near the money: Brier | z | share near the money | all rungs: Brier | z |
 | --- | --- | --- | --- | --- | --- |
-| 1.2 | -0.0035 | -11.2 | 0.04 ±0.10 | -0.0016 | -6.9 |
-| 1.4 | -0.0051 | -10.0 | 0.04 ±0.11 | -0.0020 | -4.9 |
-| 1.6 | -0.0058 | -9.2 | 0.04 ±0.12 | -0.0018 | -3.5 |
-| 2.0 | -0.0060 | -8.7 | 0.04 ±0.12 | -0.0015 | -2.6 |
+| 1.2 | -0.0035 | -11.8 | 0.05 ±0.10 | -0.0017 | -7.5 |
+| 1.4 | -0.0052 | -10.5 | 0.05 ±0.11 | -0.0021 | -5.5 |
+| 1.6 | -0.0059 | -9.7 | 0.05 ±0.11 | -0.0020 | -4.1 |
+| 2.0 | -0.0060 | -9.3 | 0.05 ±0.11 | -0.0017 | -3.2 |
 
 ## 4. Does a better-calibrated projection earn a share of the price?
 
@@ -99,13 +101,13 @@ The share of the books' price to move toward the projection to match what happen
 
 |  | markets | player-weeks | share: as projected | share: widened | Brier: projected | widened | books |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| near the money | 31,001 | 1644 | 0.03 ±0.09 | 0.04 ±0.12 | 0.2486 | 0.2428 | 0.2337 |
-| long-shot overs (books 3–15%) | 13,416 | 1632 | 0.09 ±0.08 | 0.07 ±0.10 | 0.0794 | 0.0822 | 0.0762 |
-| all rungs | 59,281 | 1645 | 0.07 ±0.06 | 0.06 ±0.08 | 0.1868 | 0.1850 | 0.1767 |
+| near the money | 35,100 | 1843 | 0.04 ±0.08 | 0.05 ±0.11 | 0.2487 | 0.2428 | 0.2340 |
+| long-shot overs (books 3–15%) | 14,921 | 1829 | 0.07 ±0.07 | 0.06 ±0.10 | 0.0813 | 0.0840 | 0.0776 |
+| all rungs | 66,815 | 1844 | 0.06 ±0.06 | 0.06 ±0.08 | 0.1880 | 0.1860 | 0.1778 |
 
 ## 5. Reading it
 
-- **Widening prices the projection better** (walk-forward, each week fitted on earlier ones): near the money -0.0058 Brier, z -9.2; all rungs -0.0018 Brier, z -3.5.
-- Better-calibrated is not better than the books: near the money the widened projection scores 0.2428 against the books' 0.2337.
-- It earns **no share near the money** (0.04 ±0.12). Better calibration is not new information: the books already carry what the projection knows, and the share is what the price uses.
+- **Widening prices the projection better** (walk-forward, each week fitted on earlier ones): near the money -0.0059 Brier, z -9.7; all rungs -0.0020 Brier, z -4.0.
+- Better-calibrated is not better than the books: near the money the widened projection scores 0.2428 against the books' 0.2340.
+- It earns **no share near the money** (0.05 ±0.11). Better calibration is not new information: the books already carry what the projection knows, and the share is what the price uses.
 - Nothing here reaches a price. The fit lives in `lib/spread-fit.mjs` and is not wired into capture: the shares in use were fitted on the projection as it was, and mixing the two would move them under the price. If the share clears zero, wire it in and refit the shares on the widened projection in the same change.

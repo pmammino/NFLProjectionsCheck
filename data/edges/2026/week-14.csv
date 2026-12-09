@@ -1,0 +1,8 @@
+Season,Week,PlayerID,Name,Team,Pos,Opp,Stat,Book,Line,Side,Proj,Odds,OppositeOdds,ImpliedProb,FairProb,Hold,OneSided,OurProb,ProjProb,Edge,ModelEdge,EdgeBasis,DevigMethod,PriceModel,MedianAdj,SpreadModel,Slot,Bettable,LineSource,FixtureID,CapturedAt
+2026,14,5971,Matthew Stafford,LAR,QB,at SF,completions,BetRivers,23.5,over,23.68,430,,0.1887,0.1887,,1,0.2348,0.5031,0.0461,0.0461,ev,none,pool,,tweedie,main,1,live,2026121339EE91B7,2026-12-09T00:24:01.129Z
+2026,14,15909,Kenneth Walker III,KC,RB,at CIN,rushYds,BetRivers,99.5,over,102.2,220,,0.3125,0.3125,,1,0.3568,0.4652,0.0443,0.0443,ev,none,pool,,tweedie,main,1,live,202612137013D40E,2026-12-09T00:24:01.129Z
+2026,14,15909,Kenneth Walker III,KC,RB,at CIN,rushYds,BetRivers,109.5,over,102.2,325,,0.2353,0.2353,,1,0.2767,0.4034,0.0414,0.0414,ev,none,pool,,tweedie,main,1,live,202612137013D40E,2026-12-09T00:24:01.129Z
+2026,14,5971,Matthew Stafford,LAR,QB,at SF,completions,BetRivers,21.5,over,23.68,220,,0.3125,0.3125,,1,0.3519,0.6165,0.0394,0.0394,ev,none,pool,,tweedie,main,1,live,2026121339EE91B7,2026-12-09T00:24:01.129Z
+2026,14,15909,Kenneth Walker III,KC,RB,at CIN,rushYds,BetRivers,89.5,over,102.2,145,,0.4082,0.4082,,1,0.4455,0.5309,0.0373,0.0373,ev,none,pool,,tweedie,main,1,live,202612137013D40E,2026-12-09T00:24:01.129Z
+2026,14,19240,Emmett Johnson,KC,RB,at CIN,rushYds,BetRivers,19.5,over,19.25,320,,0.2381,0.2381,,1,0.2693,0.5082,0.0312,0.0312,ev,none,pool,,tweedie,main,1,live,202612137013D40E,2026-12-09T00:24:01.129Z
+2026,14,14463,Colby Parkinson,LAR,TE,at SF,receptions,BetRivers,4.5,over,3.45,350,,0.2222,0.2222,,1,0.2523,0.3366,0.0301,0.0301,ev,none,pool,,tweedie,main,1,live,2026121339EE91B7,2026-12-09T00:24:01.129Z

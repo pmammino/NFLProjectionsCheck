@@ -106,7 +106,7 @@ PlayerID,Name,Team,Pos
 13466,Dawson Knox,BUF,TE
 13469,Greg Dortch,BUF,WR
 13484,Travis Homer,PIT,RB
-13491,Daniel Jones,IND,QB
+13491,Daniel Jones,ATL,QB
 13502,Hollywood Brown,PHI,WR
 13504,Jake Browning,LAC,QB
 13517,Jakobi Meyers,JAX,WR
@@ -263,6 +263,7 @@ PlayerID,Name,Team,Pos
 15984,Jaylen Warren,PIT,RB
 15989,Jerome Ford,ARI,RB
 15990,Tyler Goodson,DAL,RB
+15992,Hassan Haskins,CLE,RB
 15996,Jeremy Ruckert,NYJ,TE
 16005,Skyy Moore,GB,WR
 16010,Jalen Tolbert,MIA,WR
@@ -284,10 +285,11 @@ PlayerID,Name,Team,Pos
 16108,Ronnie Rivers,LAR,RB
 16163,Jordan Mason,MIN,RB
 16170,John FitzPatrick,KC,TE
-16277,Drew Ogletree,IND,TE
+16277,Andrew Ogletree,IND,TE
 16282,Ko Kieft,TB,TE
 16286,Nick Muse,ATL,TE
 16294,Brittain Brown,CHI,RB
+16333,Deven Thompkins,LV,WR
 16337,Britain Covey,PHI,WR
 16418,Jake Tonges,SF,TE
 16430,Irvin Charles,SEA,WR
@@ -315,6 +317,7 @@ PlayerID,Name,Team,Pos
 16719,Charlie Jones,NYG,WR
 16720,Payne Durham,TB,TE
 16728,Sean Tucker,TB,RB
+16730,Jalen Cropper,NO,WR
 16735,Israel Abanikanda,DAL,RB
 16739,Bijan Robinson,ATL,RB
 16741,Chris Brooks,GB,RB
@@ -434,6 +437,7 @@ PlayerID,Name,Team,Pos
 17829,Cody Schrader,DEN,RB
 17830,Joe Milton,PHI,QB
 17833,Ben Sinnott,WAS,TE
+17858,Dominic Lovett,DET,WR
 17863,Malik Washington,MIA,WR
 17894,Jared Wiley,KC,TE
 17908,Brevyn Spann-Ford,DAL,TE
@@ -551,8 +555,10 @@ PlayerID,Name,Team,Pos
 18653,Graham Mertz,HOU,QB
 18811,Jacory Croskey-Merritt,WAS,RB
 18822,Caleb Lohner,DEN,TE
+18838,Luke Grimm,LAC,WR
 18841,Ke'Shawn Williams,ARI,WR
 18863,Carter Runyon,LV,TE
+18877,Coleman Owen,GB,WR
 18886,Lan Larison,NE,RB
 18889,Efton Chism,NE,WR
 18894,Nate Carter,KC,RB
@@ -670,5 +676,6 @@ PlayerID,Name,Team,Pos
 19959,Alex Bullock,JAX,WR
 19989,Camden Brown,DAL,WR
 19996,Jacob De Jesus,KC,WR
+20040,Jaden Bradley,WAS,WR
 20059,Squirrel White,CHI,WR
 20074,Myles Montgomery,NE,RB

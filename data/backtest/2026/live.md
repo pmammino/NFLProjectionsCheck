@@ -1,4 +1,4 @@
-# Live backtest — 2026, through week 13
+# Live backtest — 2026, through week 14
 
 Live means the main, thursday, saturday captures: the prices and the projection that existed when the board was taken. Backfilled boards (opening, closing) are reconstructions with hindsight and are excluded. The Firehose takes every bettable edge of at least 3% at one unit, at the best price per player and stat.
 
@@ -37,6 +37,9 @@ Live means the main, thursday, saturday captures: the prices and the projection 
 | 13 | main | pool | 14,441 | 4,859 | 8 | 318 | 72% | 8 |
 | 13 | saturday | pool | 23,251 | 6,564 | 9 | 1,020 | 66% | 17 |
 | 13 | thursday | pool | 19,534 | 5,788 | 8 | 618 | 69% | 12 |
+| 14 | main | pool | 7,596 | 2,495 | 8 | 44 | 73% | 7 |
+| 14 | saturday | pool | 26,095 | 7,490 | 9 | 694 | 67% | 18 |
+| 14 | thursday | pool | 22,197 | 6,643 | 8 | 530 | 68% | 15 |
 
 ## 2. Pricing on live boards
 
@@ -49,7 +52,7 @@ Brier score against what happened, markets within 0.25 of 50/50 by the book's pr
 | week 3 | 233 | 27 | 0.2330 | 0.2398 | 0.2333 | +0.0067 (z 0.6) | +0.0002 (z 0.5) |
 | week 4 | 469 | 50 | 0.2391 | 0.2563 | 0.2392 | +0.0172 (z 1.7) | +0.0001 (z 0.5) |
 | week 5 | 4,557 | 198 | 0.2341 | 0.2466 | 0.2341 | +0.0125 (z 2.6) | +0.0000 (z 0.1) |
-| week 6 | 4,408 | 193 | 0.2306 | 0.2498 | 0.2305 | +0.0192 (z 2.9) | -0.0001 (z -0.5) |
+| week 6 | 4,407 | 193 | 0.2306 | 0.2498 | 0.2306 | +0.0192 (z 2.8) | -0.0001 (z -0.5) |
 | week 7 | 4,390 | 194 | 0.2357 | 0.2428 | 0.2356 | +0.0071 (z 1.1) | -0.0001 (z -0.6) |
 | week 8 | 3,454 | 194 | 0.2357 | 0.2564 | 0.2355 | +0.0207 (z 3.6) | -0.0002 (z -1.7) |
 | week 9 | 3,727 | 204 | 0.2305 | 0.2463 | 0.2302 | +0.0157 (z 2.8) | -0.0004 (z -2.9) |
@@ -57,7 +60,8 @@ Brier score against what happened, markets within 0.25 of 50/50 by the book's pr
 | week 11 | 3,647 | 187 | 0.2319 | 0.2403 | 0.2316 | +0.0084 (z 1.6) | -0.0003 (z -2.6) |
 | week 12 | 3,747 | 234 | 0.2341 | 0.2349 | 0.2340 | +0.0008 (z 0.2) | -0.0001 (z -0.4) |
 | week 13 | 4,228 | 199 | 0.2364 | 0.2435 | 0.2363 | +0.0071 (z 1.3) | -0.0001 (z -1.0) |
-| **all weeks** | 37,119 | 2071 | 0.2342 | 0.2457 | 0.2341 | +0.0115 (z 6.3) | -0.0001 (z -2.9) |
+| week 14 | 4,058 | 218 | 0.2256 | 0.2323 | 0.2255 | +0.0067 (z 1.4) | -0.0001 (z -0.9) |
+| **all weeks** | 41,176 | 2289 | 0.2334 | 0.2444 | 0.2333 | +0.0110 (z 6.4) | -0.0001 (z -3.0) |
 
 The z-scores use cluster-robust errors, which are unreliable under about 30 player-weeks (weeks 2, 3). Read the all-weeks row.
 
@@ -81,11 +85,12 @@ share = how far to move the books' price toward the projection to match what hap
 | week 11 | 1,435 | 187 | 0.04 ±0.39 | 10.2% | 12.6% | 7.8% |
 | week 12 | 1,446 | 233 | 0.30 ±0.34 | 10.2% | 12.3% | 8.2% |
 | week 13 | 1,587 | 197 | -0.29 ±0.50 | 10.2% | 12.4% | 9.9% |
-| **all weeks** | 15,807 | 1876 | 0.08 ±0.09 | 9.7% | 8.3% | 8.6% |
+| week 14 | 1,581 | 218 | 0.26 ±0.45 | 10.3% | 12.2% | 9.7% |
+| **all weeks** | 17,388 | 2094 | 0.09 ±0.08 | 9.7% | 8.6% | 8.7% |
 
-Walk-forward (each week priced with the share fitted on earlier weeks, floored at 0; weeks 4 @ 0.19, 5 @ 0.00, 6 @ 0.07, 7 @ 0.10, 8 @ 0.09, 9 @ 0.07, 10 @ 0.09, 11 @ 0.09, 12 @ 0.09, 13 @ 0.09): Brier -0.0000 against the books' pool (z -0.2, 1837 player-weeks). Positive = worse than the books, negative = better.
+Walk-forward (each week priced with the share fitted on earlier weeks, floored at 0; weeks 4 @ 0.19, 5 @ 0.00, 6 @ 0.07, 7 @ 0.10, 8 @ 0.09, 9 @ 0.07, 10 @ 0.09, 11 @ 0.09, 12 @ 0.09, 13 @ 0.09, 14 @ 0.08): Brier -0.0000 against the books' pool (z -0.4, 2055 player-weeks). Positive = worse than the books, negative = better.
 
-**Status: no evidence.** Nothing a price could use yet.
+**Status: worth a look.** The all-weeks share is more than two standard errors above zero but the walk-forward does not confirm it. A result carried by one week is not a result.
 
 "Happened" tends to sit above both prices: the actuals feed omits players with an all-zero line, which tilts outcomes toward overs. Read the share (a difference between two prices), not the level.
 
@@ -122,9 +127,12 @@ Walk-forward (each week priced with the share fitted on earlier weeks, floored a
 | 12 | saturday | pool | 30 | 16 | 15 | 0 + 1 no line | -73.7% ±53% | -75.3% | 8% of 13, +0.1 pts |
 | 12 | thursday | pool | 35 | 16 | 14 | 0 + 2 no line | -5.4% ±126% | -17.2% | 64% of 11, +0.6 pts |
 | 13 | main | pool | 8 | 6 | 6 | 0 | +38.3% ±182% | +38.3% | 60% of 5, +0.7 pts |
-| 13 | saturday | pool | 17 | 9 | 8 | 1 | +121.6% ±283% | +121.6% | 0% of 7, -0.0 pts |
-| 13 | thursday | pool | 12 | 5 | 4 | 1 | +15.3% ±136% | +15.3% | 100% of 4, +2.9 pts |
-| **all** |  |  |  | 512 | 474 | 2 + 24 no line + 12 ungradable | **-2.5% ±21%** | -6.1% | 40% of 414, +0.3 pts |
+| 13 | saturday | pool | 17 | 9 | 8 | 0 + 1 no line | +121.6% ±283% | +97.0% | 0% of 7, -0.0 pts |
+| 13 | thursday | pool | 12 | 5 | 4 | 0 + 1 no line | +15.3% ±136% | -7.8% | 100% of 4, +2.9 pts |
+| 14 | main | pool | 7 | 3 | 3 | 0 | -100.0% ±0% | -100.0% | 50% of 2, +0.8 pts |
+| 14 | saturday | pool | 18 | 9 | 9 | 0 | +45.0% ±145% | +45.0% | 0% of 9, +0.0 pts |
+| 14 | thursday | pool | 15 | 8 | 8 | 0 | -65.0% ±70% | -65.0% | 100% of 6, +3.0 pts |
+| **all** |  |  |  | 532 | 494 | 0 + 26 no line + 12 ungradable | **-3.3% ±20%** | -7.0% | 40% of 431, +0.4 pts |
 
 Verdict on the live total: **within noise**. "Rows at the edge bar" are the rows on the board that clear the minimum edge; the bets are what is left after the Firehose keeps one price per player and stat and the calibration guards (support floor, 20-point disagreement cap) are applied.
 
@@ -133,7 +141,7 @@ By the price the board was captured under:
 | price | bets | settled | ROI (±2σ) | CLV: beat the close |
 | --- | --- | --- | --- | --- |
 | projection | 227 | 208 | +10.9% ±28% | 40% of 164, -0.5 pts |
-| pool | 285 | 266 | -13.0% ±30% | 40% of 250, +0.9 pts |
+| pool | 305 | 286 | -13.6% ±28% | 40% of 267, +0.9 pts |
 
 ## 3b. CLV by book
 
@@ -141,17 +149,17 @@ Where the bets came from and what their prices were worth. Each bet is taken at 
 
 | book | bets | settled | ROI (±2σ) | own close: measurable · beat · avg | market close: measurable · beat · avg |
 | --- | --- | --- | --- | --- | --- |
-| DraftKings | 225 | 211 | -9.3% ±34% | 189 · 46% · +0.7 pts | 101 · 69% · +1.5 ±0.7 pts |
-| BetRivers | 135 | 119 | +0.2% ±37% | 112 · 46% · +1.0 pts | 110 · 82% · +2.9 ±0.7 pts |
+| DraftKings | 229 | 215 | -11.0% ±33% | 193 · 46% · +0.7 pts | 104 · 70% · +1.5 ±0.6 pts |
+| BetRivers | 150 | 134 | +0.8% ±35% | 124 · 46% · +1.1 pts | 119 · 83% · +3.2 ±0.7 pts |
 | Hard Rock | 82 | 78 | -35.1% ±22% | 60 · 10% · -2.6 pts | 23 · 52% · +0.7 ±1.2 pts |
-| FanDuel | 26 | 25 | +14.7% ±55% | 22 · 41% · +0.2 pts | 22 · 45% · +0.5 ±2.2 pts |
+| FanDuel | 27 | 26 | +10.3% ±54% | 23 · 39% · +0.2 pts | 23 · 48% · +0.6 ±2.1 pts |
 | Caesars | 24 | 22 | +22.2% ±92% | 20 · 35% · +1.8 pts | 20 · 55% · +1.3 ±3.1 pts |
 | theScore | 13 | 12 | +215.4% ±335% | 10 · 50% · +1.8 pts † | 5 · 80% · +4.2 ±2.9 pts † |
 | Betr | 3 | 3 | -36.4% ±127% | – | – |
 | BetMGM | 2 | 2 | +76.7% ±28% | 1 · 0% · -2.4 pts † | 2 · 50% · -0.5 ±3.7 pts † |
 | Circa | 2 | 2 | -4.5% ±191% | – | – |
 
-9 books. 229 of 512 bets have no market close: fewer than two other books quoted that exact line at the close, which is common for the one-sided alternate lines the slow books post.
+9 books. 236 of 532 bets have no market close: fewer than two other books quoted that exact line at the close, which is common for the one-sided alternate lines the slow books post.
 
 ## 4. The same live boards under the other price
 
@@ -161,27 +169,27 @@ Each live board re-priced under the model it was *not* captured under and run th
 | --- | --- | --- | --- | --- | --- |
 | projection-priced boards (5): as captured | 227 | 208 | 0 + 8 no line + 11 ungradable | +10.9% ±28% | 40% of 164, -0.5 pts |
 | … re-priced with the pool | 14 | 14 | 0 | +195.6% ±225% | 79% of 14, +3.5 pts |
-| pool-priced boards (26): as captured | 285 | 266 | 2 + 16 no line + 1 ungradable | -13.0% ±30% | 40% of 250, +0.9 pts |
-| … re-priced with the projection | 4716 | 4328 | 22 + 193 no line + 173 ungradable | +2.3% ±4% | 32% of 3979, -0.3 pts |
+| pool-priced boards (29): as captured | 305 | 286 | 0 + 18 no line + 1 ungradable | -13.6% ±28% | 40% of 267, +0.9 pts |
+| … re-priced with the projection | 5241 | 4801 | 37 + 215 no line + 188 ungradable | +4.0% ±4% | 32% of 4442, -0.3 pts |
 
-Boards: week 1 main, week 2 main, week 3 main, week 4 main, week 5 main (projection → pool); week 5 saturday, week 5 thursday, week 6 main, week 6 saturday, week 6 thursday, week 7 main, week 7 saturday, week 7 thursday, week 8 main, week 8 saturday, week 8 thursday, week 9 main, week 9 saturday, week 9 thursday, week 10 main, week 10 saturday, week 10 thursday, week 11 main, week 11 saturday, week 11 thursday, week 12 main, week 12 saturday, week 12 thursday, week 13 main, week 13 saturday, week 13 thursday (pool → projection).
+Boards: week 1 main, week 2 main, week 3 main, week 4 main, week 5 main (projection → pool); week 5 saturday, week 5 thursday, week 6 main, week 6 saturday, week 6 thursday, week 7 main, week 7 saturday, week 7 thursday, week 8 main, week 8 saturday, week 8 thursday, week 9 main, week 9 saturday, week 9 thursday, week 10 main, week 10 saturday, week 10 thursday, week 11 main, week 11 saturday, week 11 thursday, week 12 main, week 12 saturday, week 12 thursday, week 13 main, week 13 saturday, week 13 thursday, week 14 main, week 14 saturday, week 14 thursday (pool → projection).
 
 ## 5. Every persona, live only
 
 | persona | bets | settled | pending | ROI (±2σ) | CLV: beat the close |
 | --- | --- | --- | --- | --- | --- |
-| The Firehose | 512 | 474 | 2 + 24 no line + 12 ungradable | -2.5% ±21% | 40% of 414, +0.3 pts |
-| The Disciplined Flat Bettor | 79 | 76 | 1 + 2 no line | -55.1% ±38% | 53% of 66, +1.0 pts |
-| The Line Shopper | 90 | 83 | 1 + 6 no line | -36.4% ±38% | 47% of 73, +1.0 pts |
-| The Kelly Compounder | 208 | 195 | 2 + 11 no line | +4.0% ±43% | 41% of 184, +0.7 pts |
-| The Weekly Budget | 90 | 83 | 1 + 6 no line | -33.7% ±38% | 47% of 73, +1.0 pts |
+| The Firehose | 532 | 494 | 0 + 26 no line + 12 ungradable | -3.3% ±20% | 40% of 431, +0.4 pts |
+| The Disciplined Flat Bettor | 83 | 80 | 0 + 3 no line | -57.4% ±36% | 53% of 70, +1.0 pts |
+| The Line Shopper | 100 | 93 | 0 + 7 no line | -26.2% ±37% | 47% of 81, +1.1 pts |
+| The Kelly Compounder | 222 | 209 | 0 + 13 no line | +7.0% ±41% | 41% of 197, +0.8 pts |
+| The Weekly Budget | 100 | 93 | 0 + 7 no line | -20.3% ±37% | 47% of 81, +1.1 pts |
 | The Purist | 23 | 22 | 0 + 1 no line | +20.4% ±50% | 38% of 16, +0.3 pts |
 
 ## 6. Can you read it?
 
-- **Settled live bets: 474.** A verdict needs at least 200, and the per-bet spread is 2.26 units.
-- Seeing an ROI of -2.5% at two sigma takes about 31,914 settled bets; you have 474.
-- Seeing a **5%** ROI takes about 8,145 settled bets. At the current 36 settled a week that is about 211 more weeks — longer than a season.
+- **Settled live bets: 494.** A verdict needs at least 200, and the per-bet spread is 2.23 units.
+- Seeing an ROI of -3.3% at two sigma takes about 18,743 settled bets; you have 494.
+- Seeing a **5%** ROI takes about 7,986 settled bets. At the current 35 settled a week that is about 213 more weeks — longer than a season.
 - CLV resolves far faster than ROI because it is a price difference, not a coin flip, but it is partly mechanical: a slow book's off-market price stays off-market until the close.
 - Pending bets in finished weeks have no stat line. For an over that is almost always a loss the settlement cannot see; the conservative column counts them.
 - Bets on one player are correlated, so the bands are if anything too narrow.

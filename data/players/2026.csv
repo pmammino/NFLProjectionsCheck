@@ -87,6 +87,7 @@ PlayerID,Name,Team,Pos
 12746,Justin Watson,KC,WR
 12764,Mike Gesicki,CIN,TE
 12771,Braxton Berrios,NYG,WR
+12773,Cedrick Wilson,DET,WR
 12807,Durham Smythe,BAL,TE
 12809,Tyler Conklin,DET,TE
 12858,Ian Thomas,LV,TE
@@ -157,6 +158,7 @@ PlayerID,Name,Team,Pos
 14463,Colby Parkinson,LAR,TE
 14464,Quez Watkins,IND,WR
 14465,Tua Tagovailoa,ATL,QB
+14478,Sean McKeon,IND,TE
 14495,Cody White,MIN,WR
 14506,Tee Higgins,CIN,WR
 14509,Justin Jefferson,MIN,WR
@@ -166,7 +168,7 @@ PlayerID,Name,Team,Pos
 14576,Harrison Bryant,IND,TE
 14608,Charlie Woerner,ATL,TE
 14630,Juwan Johnson,NO,TE
-14636,Devin Duvernay,ARI,WR
+14636,Devin Duvernay,BAL,WR
 14641,K.J. Osborn,TEN,WR
 14657,Rico Dowdle,PIT,RB
 14750,Nick Westbrook-Ikhine,IND,WR
@@ -444,7 +446,9 @@ PlayerID,Name,Team,Pos
 17908,Brevyn Spann-Ford,DAL,TE
 17909,Carson Steele,PHI,RB
 17916,Jawhar Jordan,HOU,RB
+17918,Carter Bradley,JAX,QB
 17919,Josh Williams,TB,RB
+17944,Jabari Small,DET,RB
 17947,Isaac Guerendo,SF,RB
 17965,Devin Culp,MIN,TE
 17966,Tip Reiman,ARI,TE
@@ -458,6 +462,7 @@ PlayerID,Name,Team,Pos
 17979,Kedon Slovis,ARI,QB
 18107,Mason Tipton,NO,WR
 18160,Colson Yankoff,WAS,TE
+18170,Shawn Bowman,ARI,TE
 18251,Hayden Rucci,LAC,TE
 18263,Treyton Welch,NO,TE
 18281,Cole Burgess,PIT,WR
@@ -647,6 +652,7 @@ PlayerID,Name,Team,Pos
 19364,Matt Hibner,BAL,TE
 19365,Tanner Arkin,GB,TE
 19368,Athan Kaliakmanis,WAS,QB
+19371,Anthony Smith,DAL,WR
 19422,Jaydn Ott,KC,RB
 19425,Chip Trayanum,NYJ,RB
 19426,Josh Cuevas,BAL,TE

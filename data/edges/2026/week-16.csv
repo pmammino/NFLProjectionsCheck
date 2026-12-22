@@ -1,0 +1,30 @@
+Season,Week,PlayerID,Name,Team,Pos,Opp,Stat,Book,Line,Side,Proj,Odds,OppositeOdds,ImpliedProb,FairProb,Hold,OneSided,OurProb,ProjProb,Edge,ModelEdge,EdgeBasis,DevigMethod,PriceModel,MedianAdj,SpreadModel,Slot,Bettable,LineSource,FixtureID,CapturedAt
+2026,16,17916,Jawhar Jordan,HOU,RB,at PHI,rushYds,BetRivers,39.5,over,46.98,245,,0.2899,0.2899,,1,0.3879,0.6562,0.0980,0.0980,ev,none,pool,,tweedie,main,1,live,20261225AC3E9649,2026-12-22T20:03:55.614Z
+2026,16,17916,Jawhar Jordan,HOU,RB,at PHI,rushYds,BetRivers,29.5,over,46.98,114,,0.4673,0.4673,,1,0.5557,0.7602,0.0884,0.0884,ev,none,pool,,tweedie,main,1,live,20261225AC3E9649,2026-12-22T20:03:55.614Z
+2026,16,17967,Tyrone Tracy Jr.,NYG,RB,at DET,rushAtt,DraftKings,11.5,over,6.98,770,,0.1149,0.1149,,1,0.1926,0.1121,0.0776,0.0776,ev,none,pool,,tweedie,main,1,live,202612290619526F,2026-12-22T20:03:55.614Z
+2026,16,17689,J.J. McCarthy,NYG,QB,at DET,rushAtt,DraftKings,5.5,over,3.03,740,,0.1190,0.1190,,1,0.1938,0.1952,0.0748,0.0748,ev,none,pool,,tweedie,main,1,live,202612290619526F,2026-12-22T20:03:55.614Z
+2026,16,14394,D'Andre Swift,CHI,RB,vs GB,rushAtt,DraftKings,17.5,over,12.37,820,,0.1087,0.1087,,1,0.1818,0.1827,0.0731,0.0731,ev,none,pool,,tweedie,main,1,live,2026122510927DE8,2026-12-22T20:03:55.614Z
+2026,16,18520,Kyle Monangai,CHI,RB,vs GB,rushAtt,DraftKings,17.5,over,7.76,1160,,0.0794,0.0794,,1,0.1512,0.0649,0.0718,0.0718,ev,none,pool,,tweedie,main,1,live,2026122510927DE8,2026-12-22T20:03:55.614Z
+2026,16,19607,Kaelon Black,SF,RB,at KC,rushAtt,DraftKings,11.5,over,5.97,780,,0.1136,0.1136,,1,0.1833,0.1007,0.0697,0.0697,ev,none,pool,,tweedie,main,1,live,20261227084A7ED1,2026-12-22T20:03:55.614Z
+2026,16,14418,J.K. Dobbins,JAX,RB,at DAL,rushAtt,DraftKings,11.5,over,5.97,594,,0.1441,0.1441,,1,0.2110,0.1298,0.0669,0.0669,ev,none,pool,,tweedie,main,1,live,20261228C63E0654,2026-12-22T20:03:55.614Z
+2026,16,18554,Savion Williams,GB,WR,at CHI,recYds,BetRivers,49.5,over,26.06,440,,0.1852,0.1852,,1,0.2391,0.2100,0.0539,0.0539,ev,none,pool,,tweedie,main,1,live,2026122510927DE8,2026-12-22T20:03:55.614Z
+2026,16,14418,J.K. Dobbins,JAX,RB,at DAL,rushYds,BetRivers,49.5,over,29.1,380,,0.2083,0.2083,,1,0.2601,0.2732,0.0517,0.0517,ev,none,pool,,tweedie,main,1,live,20261228C63E0654,2026-12-22T20:03:55.614Z
+2026,16,5971,Matthew Stafford,LAR,QB,at SEA,completions,BetRivers,23.5,over,21.06,390,,0.2041,0.2041,,1,0.2541,0.3521,0.0500,0.0500,ev,none,pool,,tweedie,main,1,live,20261226AE0171BB,2026-12-22T20:03:55.614Z
+2026,16,16886,C.J. Stroud,HOU,QB,at PHI,rushAtt,DraftKings,5.5,over,3.25,414,,0.1946,0.1946,,1,0.2430,0.1672,0.0485,0.0485,ev,none,pool,,tweedie,main,1,live,20261225AC3E9649,2026-12-22T20:03:55.614Z
+2026,16,17916,Jawhar Jordan,HOU,RB,at PHI,rushAtt,BetRivers,11.5,over,10.63,350,,0.2222,0.2222,,1,0.2698,0.5345,0.0476,0.0476,ev,none,pool,,tweedie,main,1,live,20261225AC3E9649,2026-12-22T20:03:55.614Z
+2026,16,18554,Savion Williams,GB,WR,at CHI,recYds,BetRivers,39.5,over,26.06,230,,0.3030,0.3030,,1,0.3474,0.3195,0.0444,0.0444,ev,none,pool,,tweedie,main,1,live,2026122510927DE8,2026-12-22T20:03:55.614Z
+2026,16,17916,Jawhar Jordan,HOU,RB,at PHI,rushAtt,BetRivers,9.5,over,10.63,133,,0.4292,0.4292,,1,0.4722,0.6764,0.0431,0.0431,ev,none,pool,,tweedie,main,1,live,20261225AC3E9649,2026-12-22T20:03:55.614Z
+2026,16,12483,Josh Allen,BUF,QB,at DEN,completions,BetRivers,23.5,over,19.24,300,,0.2500,0.2500,,1,0.2909,0.2464,0.0409,0.0409,ev,none,pool,,tweedie,main,1,live,202612255A954B15,2026-12-22T20:03:55.614Z
+2026,16,15892,Khalil Shakir,BUF,WR,at DEN,receptions,BetRivers,6.5,over,3.99,480,,0.1724,0.1724,,1,0.2108,0.1610,0.0384,0.0384,ev,none,pool,,tweedie,main,1,live,202612255A954B15,2026-12-22T20:03:55.614Z
+2026,16,15357,Trevor Lawrence,JAX,QB,at DAL,passTD,BetRivers,2.5,over,2.04,290,,0.2564,0.2564,,1,0.2948,0.3341,0.0384,0.0384,ev,none,pool,,,main,1,live,20261228C63E0654,2026-12-22T20:03:55.614Z
+2026,16,12483,Josh Allen,BUF,QB,at DEN,completions,BetRivers,21.5,over,19.24,160,,0.3846,0.3846,,1,0.4226,0.3511,0.0380,0.0380,ev,none,pool,,tweedie,main,1,live,202612255A954B15,2026-12-22T20:03:55.614Z
+2026,16,15892,Khalil Shakir,BUF,WR,at DEN,receptions,BetRivers,7.5,over,3.99,1000,,0.0909,0.0909,,1,0.1268,0.0893,0.0359,0.0359,ev,none,pool,,tweedie,main,1,live,202612255A954B15,2026-12-22T20:03:55.614Z
+2026,16,17916,Jawhar Jordan,HOU,RB,at PHI,rushYds,BetRivers,19.5,over,46.98,-235,,0.7015,0.7015,,1,0.7366,0.8566,0.0352,0.0352,ev,none,pool,,tweedie,main,1,live,20261225AC3E9649,2026-12-22T20:03:55.614Z
+2026,16,16808,Jahmyr Gibbs,DET,RB,vs NYG,recYds,BetRivers,59.5,over,37.13,425,,0.1905,0.1905,,1,0.2253,0.2336,0.0348,0.0348,ev,none,pool,,tweedie,main,1,live,202612290619526F,2026-12-22T20:03:55.614Z
+2026,16,16935,Tank Dell,HOU,WR,at PHI,recYds,BetRivers,59.5,over,25.51,440,,0.1852,0.1852,,1,0.2199,0.0846,0.0347,0.0347,ev,none,pool,,tweedie,main,1,live,20261225AC3E9649,2026-12-22T20:03:55.614Z
+2026,16,5971,Matthew Stafford,LAR,QB,at SEA,completions,BetRivers,21.5,over,21.06,195,,0.3390,0.3390,,1,0.3721,0.4677,0.0332,0.0332,ev,none,pool,,tweedie,main,1,live,20261226AE0171BB,2026-12-22T20:03:55.614Z
+2026,16,15892,Khalil Shakir,BUF,WR,at DEN,receptions,BetRivers,5.5,over,3.99,240,,0.2941,0.2941,,1,0.3267,0.2692,0.0325,0.0325,ev,none,pool,,tweedie,main,1,live,202612255A954B15,2026-12-22T20:03:55.614Z
+2026,16,18554,Savion Williams,GB,WR,at CHI,recYds,BetRivers,29.5,over,26.06,118,,0.4587,0.4587,,1,0.4901,0.4621,0.0314,0.0314,ev,none,pool,,tweedie,main,1,live,2026122510927DE8,2026-12-22T20:03:55.614Z
+2026,16,15357,Trevor Lawrence,JAX,QB,at DAL,passTD,BetRivers,3.5,over,2.04,1100,,0.0833,0.0833,,1,0.1146,0.1502,0.0312,0.0312,ev,none,pool,,,main,1,live,20261228C63E0654,2026-12-22T20:03:55.614Z
+2026,16,18520,Kyle Monangai,CHI,RB,vs GB,rushYds,BetRivers,59.5,over,34.52,250,,0.2857,0.2857,,1,0.3161,0.3016,0.0304,0.0304,ev,none,pool,,tweedie,main,1,live,2026122510927DE8,2026-12-22T20:03:55.614Z
+2026,16,18554,Savion Williams,GB,WR,at CHI,receptions,BetRivers,5.5,over,2.35,1150,,0.0800,0.0800,,1,0.1104,0.0925,0.0304,0.0304,ev,none,pool,,tweedie,main,1,live,2026122510927DE8,2026-12-22T20:03:55.614Z

@@ -1,0 +1,8 @@
+Season,Week,Persona,PlayerID,Name,Team,Pos,Opp,Stat,Book,Line,Side,Odds,OppositeOdds,ImpliedProb,FairProb,Hold,OneSided,OurProb,Edge,ModelEdge,EdgeBucket,PriceModel,MedianAdj,Bettable,Slot,StakeUnits,ScaledBy,BankrollBefore,Status,Actual,PnlUnits,ClvStatus,ClvProb,ClvPct,ClosingOdds,ClosingLine,LineMove,Source,CapturedAt
+2026,16,disciplined,17967,Tyrone Tracy Jr.,NYG,RB,at DET,rushAtt,DraftKings,11.5,over,770,,0.1149,0.1149,,1,0.1926,0.0776,0.0776,5-10%,pool,,1,main,1,1,100,pending,,,,,,,,,opticodds,2026-12-22T20:03:55.614Z
+2026,16,disciplined,17689,J.J. McCarthy,NYG,QB,at DET,rushAtt,DraftKings,5.5,over,740,,0.1190,0.1190,,1,0.1938,0.0748,0.0748,5-10%,pool,,1,main,1,1,100,pending,,,,,,,,,opticodds,2026-12-22T20:03:55.614Z
+2026,16,disciplined,14394,D'Andre Swift,CHI,RB,vs GB,rushAtt,DraftKings,17.5,over,820,,0.1087,0.1087,,1,0.1818,0.0731,0.0731,5-10%,pool,,1,main,1,1,100,pending,,,,,,,,,opticodds,2026-12-22T20:03:55.614Z
+2026,16,disciplined,18520,Kyle Monangai,CHI,RB,vs GB,rushAtt,DraftKings,17.5,over,1160,,0.0794,0.0794,,1,0.1512,0.0718,0.0718,5-10%,pool,,1,main,1,1,100,pending,,,,,,,,,opticodds,2026-12-22T20:03:55.614Z
+2026,16,disciplined,19607,Kaelon Black,SF,RB,at KC,rushAtt,DraftKings,11.5,over,780,,0.1136,0.1136,,1,0.1833,0.0697,0.0697,5-10%,pool,,1,main,1,1,100,pending,,,,,,,,,opticodds,2026-12-22T20:03:55.614Z
+2026,16,disciplined,14418,J.K. Dobbins,JAX,RB,at DAL,rushAtt,DraftKings,11.5,over,594,,0.1441,0.1441,,1,0.2110,0.0669,0.0669,5-10%,pool,,1,main,1,1,100,pending,,,,,,,,,opticodds,2026-12-22T20:03:55.614Z
+2026,16,disciplined,16886,C.J. Stroud,HOU,QB,at PHI,rushAtt,DraftKings,5.5,over,414,,0.1946,0.1946,,1,0.2430,0.0485,0.0485,3-5%,pool,,1,main,1,1,100,pending,,,,,,,,,opticodds,2026-12-22T20:03:55.614Z

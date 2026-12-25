@@ -44,6 +44,7 @@ PlayerID,Name,Team,Pos
 11690,Christian McCaffrey,SF,RB
 11691,James Conner,ARI,RB
 11698,Samaje Perine,CIN,RB
+11707,Joe Mixon,SEA,RB
 11709,Mitchell Trubisky,TEN,QB
 11712,Deshaun Watson,CLE,QB
 11718,Chris Godwin,TB,WR
@@ -224,6 +225,7 @@ PlayerID,Name,Team,Pos
 15802,Rachaad White,WAS,RB
 15807,Kyren Williams,LAR,RB
 15810,Breece Hall,NYJ,RB
+15815,Erik Ezukanma,PHI,WR
 15821,Jelani Woods,NYJ,TE
 15825,Sam Howell,DAL,QB
 15828,Malik Davis,DAL,RB
@@ -685,6 +687,7 @@ PlayerID,Name,Team,Pos
 19959,Alex Bullock,JAX,WR
 19989,Camden Brown,DAL,WR
 19996,Jacob De Jesus,KC,WR
+20032,Joshua Pitsenberger,HOU,RB
 20040,Jaden Bradley,WAS,WR
 20059,Squirrel White,CHI,WR
 20074,Myles Montgomery,NE,RB

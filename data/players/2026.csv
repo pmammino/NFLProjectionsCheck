@@ -58,7 +58,7 @@ PlayerID,Name,Team,Pos
 11807,Jonnu Smith,GB,TE
 11834,Joshua Dobbs,DET,QB
 11839,Patrick Mahomes,KC,QB
-11841,Cooper Rush,ATL,QB
+11841,Cooper Rush,PIT,QB
 11847,Kendrick Bourne,ARI,WR
 11861,Mack Hollins,NE,WR
 11863,Cooper Kupp,SEA,WR
@@ -456,6 +456,7 @@ PlayerID,Name,Team,Pos
 17966,Tip Reiman,ARI,TE
 17967,Tyrone Tracy,NYG,RB
 17968,George Holani,SEA,RB
+17970,Kendall Milton,CIN,RB
 17971,Anthony Gould,IND,WR
 17974,Ryan Flournoy,DAL,WR
 17975,Devaughn Vele,NO,WR
@@ -476,6 +477,7 @@ PlayerID,Name,Team,Pos
 18407,Qadir Ismail,CHI,TE
 18443,DJ Giddens,IND,RB
 18445,Omarion Hampton,LAC,RB
+18447,AJ Henning,MIA,WR
 18448,DJ Uiagalelei,LAC,QB
 18449,Woody Marks,HOU,RB
 18450,Ollie Gordon,MIA,RB
@@ -543,6 +545,7 @@ PlayerID,Name,Team,Pos
 18554,Savion Williams,GB,WR
 18555,Jaylin Noel,HOU,WR
 18558,Dont'e Thornton,LV,WR
+18559,Antwane Wells,ATL,WR
 18562,Pat Bryant,DEN,WR
 18565,Kurtis Rourke,SF,QB
 18567,LaJohntay Wester,BAL,WR
@@ -671,6 +674,7 @@ PlayerID,Name,Team,Pos
 19448,Nate Boerkircher,JAX,TE
 19450,Will Kacmarek,MIA,TE
 19452,Bauer Sharp,TB,TE
+19602,Tyren Montgomery,TEN,WR
 19605,Carson Towt,IND,TE
 19607,Kaelon Black,SF,RB
 19608,Carsen Ryan,CLE,TE

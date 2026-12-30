@@ -220,6 +220,7 @@ PlayerID,Name,Team,Pos
 15542,Davis Mills,HOU,QB
 15559,Simi Fehoko,ARI,WR
 15566,Luke Farrell,SF,TE
+15567,Zach Davidson,BUF,TE
 15579,Kene Nwangwu,NYJ,RB
 15663,Austin Trammell,JAX,WR
 15681,Brock Wright,DET,TE
@@ -571,6 +572,7 @@ PlayerID,Name,Team,Pos
 18841,Ke'Shawn Williams,ARI,WR
 18863,Carter Runyon,LV,TE
 18877,Coleman Owen,GB,WR
+18884,Tre Watson,MIA,TE
 18886,Lan Larison,NE,RB
 18889,Efton Chism,NE,WR
 18894,Nate Carter,KC,RB
@@ -608,7 +610,7 @@ PlayerID,Name,Team,Pos
 19268,Carnell Tate,TEN,WR
 19271,Miller Moss,CHI,QB
 19275,Ty Simpson,LAR,QB
-19276,Justin Joly,MIA,TE
+19276,Justin Joly,TEN,TE
 19278,Max Klare,LAR,TE
 19279,Kenyon Sadiq,NYJ,TE
 19281,Fernando Mendoza,LV,QB
